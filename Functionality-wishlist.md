@@ -6,6 +6,4 @@ Toggle the site assessment screen at the end of the workflow.  If Sample complet
 
 Enable using the phone's internal gallery for adding bugpics
 
-CERDI wishlist
-show site photo
-show sample bug photos
+CERDI wishlist - show site photo - show sample bug photos
